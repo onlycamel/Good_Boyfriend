@@ -1,0 +1,5 @@
+Flask==3.0.0
+flask-cors==4.0.0
+dnspython==2.4.2
+openpyxl==3.1.2
+PySocks==1.7.1
